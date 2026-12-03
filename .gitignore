@@ -1,4 +1,13 @@
+/.DS_Store
 /nbproject/
 /debug/
 /dist/
 /build/
+/_build/
+/out/
+/.vscode/*.mplab-local.json
+/.vscode/settings.json
+/cmake/*/*/.generated/
+/cmake/*/*/CMakeLists.txt
+/cmake/*/*/CMakePresets.json
+/mcc-manifest-autosave.yml
