@@ -24,7 +24,10 @@
  * 
  */
 
-#include    "OLED_I2C_Q.h"
+#include "OLED_I2C_Q.h"
+#include "mcc_generated_files/i2c_host/i2c1.h"
+#include "font5x7.h"
+#include "font12x16.h"
 
 #define     contrast    24   //127だと露出オーバーISO400　f2.8 1/1.6　60でもややオーバー 30でもすこしにじむ
 

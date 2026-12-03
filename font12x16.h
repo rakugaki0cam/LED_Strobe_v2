@@ -7,9 +7,6 @@
 #ifndef FONT12X16_H
 #define	FONT12X16_H
 
-#include    "header.h"
-
-
 extern const char font12[][24];
 
 #endif	//FONT12X16_H

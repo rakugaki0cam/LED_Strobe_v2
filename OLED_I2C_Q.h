@@ -8,8 +8,7 @@
 #ifndef OLED_I2C_Q_H
 #define	OLED_I2C_Q_H
 
-
-#include    "header.h"
+#include <stdint.h>
 
 
 #define OLED_address     0x3c            // I2CÚ‘±¬Œ^OLED 128x64 ‚ÌƒAƒhƒŒƒX 0x3c + Write bit0->0 = 0x78
