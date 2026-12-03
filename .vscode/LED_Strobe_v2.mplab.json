@@ -4,12 +4,12 @@
     "configurations": [
         {
             "name": "default",
-            "id": "conf1",
+            "id": "",
             "device": "PIC18F27Q43",
             "imageType": "application",
             "imagePath": "./out/LED_Strobe_v2/default.elf",
             "toolProperties": "default-tool",
-            "tool": "pk4hybrid",
+            "tool": "PICkit 4",
             "packs": [
                 {
                     "name": "PIC18F-Q_DFP",
