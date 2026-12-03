@@ -257,7 +257,7 @@ void UART1_Write(uint8_t txData)
     U1TXB = txData; 
 }
 
-char getch(void)
+int getch(void)
 {
     while(!(UART1_IsRxReady()));
     return UART1_Read();
